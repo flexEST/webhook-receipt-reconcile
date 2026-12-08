@@ -1,0 +1,74 @@
+{
+  "asOf": "2026-01-02T12:00:00Z",
+  "deadlineSeconds": 180,
+  "deliveries": [
+    {
+      "attemptId": "a1",
+      "eventId": "order-101",
+      "at": "2026-01-02T11:55:00Z",
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "attemptId": "a2",
+      "eventId": "order-101",
+      "at": "2026-01-02T11:56:00Z",
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "attemptId": "a3",
+      "eventId": "order-102",
+      "at": "2026-01-02T11:53:00Z",
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "attemptId": "a4",
+      "eventId": "order-103",
+      "at": "2026-01-02T11:54:00Z",
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "attemptId": "a5",
+      "eventId": "order-104",
+      "at": "2026-01-02T11:59:00Z",
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "attemptId": "a6",
+      "eventId": "order-105",
+      "at": "2026-01-02T11:55:00Z",
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ],
+  "receipts": [
+    {
+      "receiptId": "r1",
+      "eventId": "order-101",
+      "at": "2026-01-02T11:56:30Z",
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "receiptId": "r2",
+      "eventId": "order-102",
+      "at": "2026-01-02T11:58:30Z",
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "receiptId": "r3",
+      "eventId": "order-105",
+      "at": "2026-01-02T11:56:00Z",
+      "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    {
+      "receiptId": "r4",
+      "eventId": "order-106",
+      "at": "2026-01-02T11:58:00Z",
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "receiptId": "r5",
+      "eventId": "order-104",
+      "at": "2026-01-02T12:01:00Z",
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ]
+}
